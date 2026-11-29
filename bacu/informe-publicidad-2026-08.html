@@ -1,0 +1,688 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Bacu · Publicidad digital 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --dark:#001E29;
+  --lime:#C8FF00;
+  --lime-dark:#303D00;
+  --fucsia:#EA4099;
+  --fucsia-dark:#B81469;
+  --ink:#000000;
+  --paper:#FFFFFF;
+  --rule:rgba(0,30,41,.14);
+  --soft:rgba(0,30,41,.045);
+  --meta:#001E29;
+  --tiktok:#EA4099;
+  --google:#C8FF00;
+  --linkedin:rgba(0,30,41,.38);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:"Open Sans","Helvetica Neue",Arial,sans-serif;
+  font-size:15px;
+  line-height:1.65;
+  font-weight:400;
+}
+.wrap{max-width:900px;margin:0 auto;padding:0 24px 96px}
+
+/* ---------- cabecera ---------- */
+.masthead{
+  background:var(--dark);
+  color:#fff;
+  padding:56px 24px 48px;
+  margin-bottom:56px;
+}
+.masthead-inner{max-width:900px;margin:0 auto}
+.brand{
+  font-size:12px;
+  letter-spacing:.18em;
+  text-transform:uppercase;
+  color:var(--lime);
+  font-weight:700;
+  margin:0 0 22px;
+}
+h1{
+  font-family:"Playfair Display",Georgia,serif;
+  font-weight:700;
+  font-size:clamp(30px,6vw,44px);
+  line-height:1.12;
+  margin:0 0 14px;
+  color:#fff;
+}
+.masthead .sub{
+  margin:0;
+  font-size:15px;
+  color:rgba(255,255,255,.78);
+}
+
+/* ---------- secciones ---------- */
+section{margin:0 0 60px}
+h2{
+  font-family:"Playfair Display",Georgia,serif;
+  font-weight:700;
+  font-size:clamp(23px,4.4vw,32px);
+  line-height:1.2;
+  margin:0 0 8px;
+  color:var(--dark);
+}
+h2 .accent{
+  background:var(--lime);
+  color:var(--ink);
+  padding:0 .22em;
+}
+h3{
+  font-family:"Playfair Display",Georgia,serif;
+  font-weight:600;
+  font-size:clamp(19px,3.4vw,24px);
+  margin:44px 0 6px;
+  color:var(--dark);
+}
+.kicker{
+  font-size:12px;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  font-weight:700;
+  color:var(--fucsia-dark);
+  margin:0 0 6px;
+}
+.rule{height:3px;background:var(--dark);border:0;margin:0 0 26px;width:64px}
+p{margin:0 0 16px}
+.lead{font-size:16.5px}
+
+/* ---------- cifras destacadas ---------- */
+.stats{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
+  gap:14px;
+  margin:30px 0 34px;
+}
+.stat{
+  background:var(--dark);
+  color:#fff;
+  padding:22px 20px;
+  border-radius:2px;
+}
+.stat .n{
+  font-family:"Playfair Display",Georgia,serif;
+  font-size:clamp(26px,5vw,34px);
+  line-height:1.05;
+  font-weight:700;
+  color:var(--lime);
+  display:block;
+  margin-bottom:8px;
+}
+.stat .l{
+  font-size:12.5px;
+  line-height:1.45;
+  color:rgba(255,255,255,.8);
+  display:block;
+}
+
+/* ---------- tablas ---------- */
+.scroll-x{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:22px 0 26px}
+table{border-collapse:collapse;width:100%;min-width:480px;font-size:14px}
+thead th{
+  background:var(--dark);
+  color:#fff;
+  text-align:left;
+  font-weight:600;
+  font-size:12.5px;
+  letter-spacing:.03em;
+  padding:11px 14px;
+  white-space:nowrap;
+}
+tbody td{padding:10px 14px;border-bottom:1px solid var(--rule);white-space:nowrap}
+tbody tr:nth-child(even) td{background:var(--soft)}
+tbody tr.total td{font-weight:700;border-top:2px solid var(--dark);background:transparent}
+td.num,th.num{text-align:right}
+caption{caption-side:bottom;text-align:left;font-size:12.5px;color:rgba(0,0,0,.55);padding-top:10px}
+
+/* ---------- gráficas ---------- */
+figure{margin:30px 0 34px}
+.chart-box{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.chart-box svg{display:block;min-width:620px;width:100%;height:auto}
+figcaption{
+  font-size:12.5px;
+  color:rgba(0,0,0,.6);
+  margin-top:12px;
+  line-height:1.5;
+}
+.legend{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px 20px;
+  margin-top:14px;
+  font-size:12.5px;
+  color:var(--dark);
+}
+.legend span{display:inline-flex;align-items:center;gap:7px}
+.swatch{width:14px;height:14px;border-radius:2px;display:inline-block;border:1px solid rgba(0,30,41,.2)}
+
+/* ---------- frentes de trabajo ---------- */
+.frentes{list-style:none;margin:24px 0 0;padding:0;counter-reset:f}
+.frentes li{
+  counter-increment:f;
+  border-left:4px solid var(--lime);
+  padding:2px 0 2px 20px;
+  margin:0 0 26px;
+}
+.frentes h4{
+  font-family:"Playfair Display",Georgia,serif;
+  font-size:18px;
+  font-weight:600;
+  margin:0 0 6px;
+  color:var(--dark);
+}
+.frentes h4::before{
+  content:counter(f);
+  display:inline-block;
+  background:var(--dark);
+  color:var(--lime);
+  font-family:"Open Sans",sans-serif;
+  font-size:12px;
+  font-weight:700;
+  width:22px;height:22px;
+  line-height:22px;
+  text-align:center;
+  border-radius:50%;
+  margin-right:10px;
+  vertical-align:2px;
+}
+.frentes p{margin:0}
+
+.note{
+  background:var(--soft);
+  border-left:4px solid var(--fucsia);
+  padding:16px 20px;
+  margin:26px 0;
+  font-size:14px;
+}
+
+footer{
+  border-top:1px solid var(--rule);
+  margin-top:72px;
+  padding-top:22px;
+  font-size:12.5px;
+  color:rgba(0,0,0,.55);
+}
+footer strong{color:var(--dark);font-weight:600}
+
+@media (max-width:600px){
+  .masthead{padding:40px 20px 34px;margin-bottom:40px}
+  .wrap{padding:0 20px 72px}
+  body{font-size:15.5px}
+  section{margin-bottom:48px}
+}
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="masthead-inner">
+    <p class="brand">delaossa.co · marketing digital + IA aplicada</p>
+    <h1>Bacu · Publicidad digital 2026</h1>
+    <p class="sub">Resultados y frentes de trabajo · 1 de enero a 20 de agosto de 2026</p>
+  </div>
+</header>
+
+<div class="wrap">
+
+<!-- ============ LO ESENCIAL ============ -->
+<section>
+  <p class="kicker">Resumen</p>
+  <h2>Lo <span class="accent">esencial</span></h2>
+  <hr class="rule">
+
+  <p class="lead">En 2025 la marca pautaba en dos plataformas y el 87% del dinero vivía en una sola. Hoy opera en cuatro y esa concentración bajó al 53%.</p>
+
+  <p>La inversión creció, y creció mejor. Cada millón invertido en Meta alcanzó 78.184 personas, contra 55.196 del año pasado. Un 42% más de gente por el mismo peso.</p>
+
+  <p>Entre Meta y TikTok la marca llegó a 13.992.666 personas: 66,5% en Bogotá y alrededores, 33,5% en Medellín y alrededores. El sitio web pasó de 23.574 a 65.533 usuarios.</p>
+
+  <div class="stats">
+    <div class="stat"><span class="n">13.992.666</span><span class="l">personas alcanzadas entre Meta y TikTok</span></div>
+    <div class="stat"><span class="n">+42%</span><span class="l">más personas por cada millón invertido en Meta</span></div>
+    <div class="stat"><span class="n">4</span><span class="l">plataformas activas, frente a 2 en 2025</span></div>
+    <div class="stat"><span class="n">+178%</span><span class="l">usuarios del sitio web contra el mismo período de 2025</span></div>
+  </div>
+
+  <figure>
+    <div class="chart-box">
+      <svg viewBox="0 0 800 400" role="img" aria-label="Participación de cada plataforma en el gasto mensual, enero a diciembre de 2026">
+        <rect x="0" y="0" width="800" height="400" fill="#FFFFFF"/>
+        <!-- ejes -->
+        <line x1="70" y1="40" x2="70" y2="340" stroke="rgba(0,30,41,.25)" stroke-width="1"/>
+        <line x1="70" y1="340" x2="770" y2="340" stroke="rgba(0,30,41,.25)" stroke-width="1"/>
+        <text x="62" y="45" text-anchor="end" font-family="Open Sans, sans-serif" font-size="13" fill="rgba(0,30,41,.65)">100%</text>
+        <text x="62" y="194" text-anchor="end" font-family="Open Sans, sans-serif" font-size="13" fill="rgba(0,30,41,.65)">50%</text>
+        <text x="62" y="345" text-anchor="end" font-family="Open Sans, sans-serif" font-size="13" fill="rgba(0,30,41,.65)">0%</text>
+
+        <!-- Meta -->
+        <polygon fill="#001E29" points="70,85.6 133.6,91.3 197.3,84.1 260.9,90.7 324.5,124.6 388.2,160.3 451.8,179.5 515.5,169.6 579.1,178 642.7,181 706.4,184 770,178 770,340 70,340"/>
+        <!-- TikTok -->
+        <polygon fill="#EA4099" points="70,53.8 133.6,64.3 197.3,57.1 260.9,61.6 324.5,63.4 388.2,62.8 451.8,83.2 515.5,111.7 579.1,100 642.7,100 706.4,103 770,100 770,178 706.4,184 642.7,181 579.1,178 515.5,169.6 451.8,179.5 388.2,160.3 324.5,124.6 260.9,90.7 197.3,84.1 133.6,91.3 70,85.6"/>
+        <!-- Google -->
+        <polygon fill="#C8FF00" points="70,40 133.6,40 197.3,40 260.9,44.8 324.5,54.7 388.2,52.9 451.8,48.4 515.5,54.7 579.1,46 642.7,43 706.4,43 770,43 770,100 706.4,103 642.7,100 579.1,100 515.5,111.7 451.8,83.2 388.2,62.8 324.5,63.4 260.9,61.6 197.3,57.1 133.6,64.3 70,53.8"/>
+        <!-- LinkedIn -->
+        <polygon fill="rgba(0,30,41,.38)" points="70,40 133.6,40 197.3,40 260.9,40 324.5,40 388.2,40 451.8,40 515.5,40 579.1,40 642.7,40 706.4,40 770,40 770,43 706.4,43 642.7,43 579.1,46 515.5,54.7 451.8,48.4 388.2,52.9 324.5,54.7 260.9,44.8 197.3,40 133.6,40 70,40"/>
+
+        <!-- quiebre ejecutado / plan -->
+        <line x1="547.3" y1="34" x2="547.3" y2="340" stroke="#000000" stroke-width="1.5" stroke-dasharray="5 4"/>
+        <text x="553" y="30" font-family="Open Sans, sans-serif" font-size="13" font-weight="600" fill="#000000">plan</text>
+        <text x="541" y="30" text-anchor="end" font-family="Open Sans, sans-serif" font-size="13" font-weight="600" fill="#000000">ejecutado</text>
+
+        <!-- meses -->
+        <g font-family="Open Sans, sans-serif" font-size="13" fill="rgba(0,30,41,.7)" text-anchor="middle">
+          <text x="70" y="362">Ene</text>
+          <text x="133.6" y="362">Feb</text>
+          <text x="197.3" y="362">Mar</text>
+          <text x="260.9" y="362">Abr</text>
+          <text x="324.5" y="362">May</text>
+          <text x="388.2" y="362">Jun</text>
+          <text x="451.8" y="362">Jul</text>
+          <text x="515.5" y="362">Ago</text>
+          <text x="579.1" y="362">Sep</text>
+          <text x="642.7" y="362">Oct</text>
+          <text x="706.4" y="362">Nov</text>
+          <text x="770" y="362">Dic</text>
+        </g>
+
+        <!-- anotaciones -->
+        <text x="150" y="200" font-family="Open Sans, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Meta 85%</text>
+        <text x="700" y="270" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Meta 52%</text>
+      </svg>
+    </div>
+    <div class="legend">
+      <span><i class="swatch" style="background:#001E29"></i>Meta</span>
+      <span><i class="swatch" style="background:#EA4099"></i>TikTok</span>
+      <span><i class="swatch" style="background:#C8FF00"></i>Google</span>
+      <span><i class="swatch" style="background:rgba(0,30,41,.38)"></i>LinkedIn</span>
+    </div>
+    <figcaption>Participación de cada plataforma en el gasto del mes. Enero a julio ejecutado, agosto proyectado sobre el ritmo de los primeros 20 días, septiembre a diciembre planeado.</figcaption>
+  </figure>
+</section>
+
+<!-- ============ PARTE 1 ============ -->
+<section>
+  <p class="kicker">Parte 1</p>
+  <h2>Las <span class="accent">plataformas</span></h2>
+  <hr class="rule">
+
+  <figure>
+    <div class="chart-box">
+      <svg viewBox="0 0 800 400" role="img" aria-label="Inversión mensual por plataforma en millones de pesos">
+        <rect x="0" y="0" width="800" height="400" fill="#FFFFFF"/>
+        <g stroke="rgba(0,30,41,.12)" stroke-width="1">
+          <line x1="70" y1="340" x2="770" y2="340"/>
+          <line x1="70" y1="278" x2="770" y2="278"/>
+          <line x1="70" y1="216" x2="770" y2="216"/>
+          <line x1="70" y1="154" x2="770" y2="154"/>
+          <line x1="70" y1="92" x2="770" y2="92"/>
+          <line x1="70" y1="30" x2="770" y2="30"/>
+        </g>
+        <g font-family="Open Sans, sans-serif" font-size="13" fill="rgba(0,30,41,.65)" text-anchor="end">
+          <text x="62" y="344">0</text>
+          <text x="62" y="282">5M</text>
+          <text x="62" y="220">10M</text>
+          <text x="62" y="158">15M</text>
+          <text x="62" y="96">20M</text>
+          <text x="62" y="34">25M</text>
+        </g>
+
+        <polyline fill="none" stroke="#001E29" stroke-width="3" stroke-linejoin="round" points="70,156.4 170,147.1 270,57.4 370,91.9 470,120.4 570,133.2 670,153.6 770,170.4"/>
+        <polyline fill="none" stroke="#EA4099" stroke-width="3" stroke-linejoin="round" points="70,317.1 170,319.2 270,310.0 370,311.0 470,277.5 570,227.7 670,228.0 770,282.2"/>
+        <polyline fill="none" stroke="#303D00" stroke-width="3" stroke-linejoin="round" points="70,330.0 170,321.2 270,321.3 370,323.4 470,331.2 570,328.7 670,299.6 770,283.2"/>
+        <polyline fill="none" stroke="rgba(0,30,41,.4)" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="1 0" points="370,335.3 470,325.0 570,325.1 670,330.2 770,325.4"/>
+
+        <g fill="#C8FF00" stroke="#303D00" stroke-width="1.5">
+          <circle cx="70" cy="330.0" r="4"/><circle cx="170" cy="321.2" r="4"/><circle cx="270" cy="321.3" r="4"/><circle cx="370" cy="323.4" r="4"/>
+          <circle cx="470" cy="331.2" r="4"/><circle cx="570" cy="328.7" r="4"/><circle cx="670" cy="299.6" r="4"/><circle cx="770" cy="283.2" r="4"/>
+        </g>
+
+        <text x="270" y="46" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="14" font-weight="700" fill="#001E29">22,8M</text>
+        <text x="570" y="216" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="14" font-weight="700" fill="#B81469">9,1M</text>
+        <text x="762" y="272" text-anchor="end" font-family="Open Sans, sans-serif" font-size="14" font-weight="700" fill="#303D00">4,6M</text>
+
+        <g font-family="Open Sans, sans-serif" font-size="13" fill="rgba(0,30,41,.7)" text-anchor="middle">
+          <text x="70" y="362">Ene</text><text x="170" y="362">Feb</text><text x="270" y="362">Mar</text><text x="370" y="362">Abr</text>
+          <text x="470" y="362">May</text><text x="570" y="362">Jun</text><text x="670" y="362">Jul</text><text x="770" y="362">Ago</text>
+        </g>
+      </svg>
+    </div>
+    <div class="legend">
+      <span><i class="swatch" style="background:#001E29"></i>Meta</span>
+      <span><i class="swatch" style="background:#EA4099"></i>TikTok</span>
+      <span><i class="swatch" style="background:#C8FF00;border-color:#303D00"></i>Google</span>
+      <span><i class="swatch" style="background:rgba(0,30,41,.4)"></i>LinkedIn</span>
+    </div>
+    <figcaption>Inversión mensual por plataforma en millones de pesos. Agosto proyectado sobre el ritmo de los primeros 20 días.</figcaption>
+  </figure>
+
+  <h3>Meta, el motor</h3>
+  <div class="scroll-x">
+    <table>
+      <thead><tr><th>Métrica</th><th class="num">2025</th><th class="num">2026</th><th class="num">Variación</th></tr></thead>
+      <tbody>
+        <tr><td>Alcance</td><td class="num">2.516.856</td><td class="num">10.275.421</td><td class="num">+308%</td></tr>
+        <tr><td>Personas por millón invertido</td><td class="num">55.196</td><td class="num">78.184</td><td class="num">+42%</td></tr>
+        <tr><td>CPM</td><td class="num">$3.820</td><td class="num">$2.214</td><td class="num">&minus;42%</td></tr>
+        <tr><td>Frecuencia</td><td class="num">3,26</td><td class="num">5,78</td><td class="num">+77%</td></tr>
+        <tr><td>Seguidores de Instagram por pauta</td><td class="num">71</td><td class="num">13.796</td><td class="num">&times;194</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>El costo por mil impresiones cayó 42%. Eso no ocurre por suerte: la plataforma cobra menos cuando el anuncio le interesa a quien lo ve. Detrás de esa cifra hay mejor segmentación y creatividades más afinadas a cada audiencia.</p>
+
+  <p>La frecuencia subió a 5,78 impactos por persona. Más recordación, y también una señal de operación: se está impactando 77% más veces con un banco creativo que no creció al mismo ritmo.</p>
+
+  <p>De los 13.796 seguidores, 11.714 vinieron de una campaña dedicada. Los 2.082 restantes, producidos por el resto de la operación, siguen siendo 29 veces lo logrado en todo 2025.</p>
+
+  <p>Reparto geográfico: Bogotá y alrededores tomó 68,4% de la inversión y entregó 65,2% del alcance. Medellín tomó 31,6% y entregó 34,8%. Medellín rinde más alcance por peso invertido.</p>
+
+  <figure>
+    <div class="chart-box">
+      <svg viewBox="0 0 800 300" role="img" aria-label="Meta 2025 contra 2026 en CPM y personas alcanzadas por millón invertido">
+        <rect x="0" y="0" width="800" height="300" fill="#FFFFFF"/>
+        <line x1="60" y1="230" x2="370" y2="230" stroke="rgba(0,30,41,.25)"/>
+        <line x1="430" y1="230" x2="740" y2="230" stroke="rgba(0,30,41,.25)"/>
+
+        <text x="60" y="34" font-family="Playfair Display, Georgia, serif" font-size="18" font-weight="600" fill="#001E29">Costo por mil impresiones</text>
+        <text x="430" y="34" font-family="Playfair Display, Georgia, serif" font-size="18" font-weight="600" fill="#001E29">Personas por millón invertido</text>
+
+        <rect x="110" y="70" width="80" height="160" fill="rgba(0,30,41,.35)"/>
+        <rect x="230" y="137.3" width="80" height="92.7" fill="#C8FF00"/>
+        <text x="150" y="60" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="16" font-weight="700" fill="#001E29">$3.820</text>
+        <text x="270" y="127" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="16" font-weight="700" fill="#001E29">$2.214</text>
+        <text x="150" y="250" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="14" fill="rgba(0,30,41,.7)">2025</text>
+        <text x="270" y="250" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="14" fill="rgba(0,30,41,.7)">2026</text>
+        <text x="215" y="278" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="15" font-weight="700" fill="#B81469">&minus;42%</text>
+
+        <rect x="480" y="117.1" width="80" height="112.9" fill="rgba(0,30,41,.35)"/>
+        <rect x="600" y="70" width="80" height="160" fill="#C8FF00"/>
+        <text x="520" y="107" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="16" font-weight="700" fill="#001E29">55.196</text>
+        <text x="640" y="60" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="16" font-weight="700" fill="#001E29">78.184</text>
+        <text x="520" y="250" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="14" fill="rgba(0,30,41,.7)">2025</text>
+        <text x="640" y="250" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="14" fill="rgba(0,30,41,.7)">2026</text>
+        <text x="585" y="278" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="15" font-weight="700" fill="#B81469">+42%</text>
+      </svg>
+    </div>
+    <figcaption>Dos maneras de decir lo mismo: el dinero de 2026 compró más gente que el de 2025.</figcaption>
+  </figure>
+
+  <h3>TikTok, de prueba a segundo canal</h3>
+  <div class="scroll-x">
+    <table>
+      <thead><tr><th>Métrica</th><th class="num">2026</th></tr></thead>
+      <tbody>
+        <tr><td>Inversión</td><td class="num">$34.422.939</td></tr>
+        <tr><td>Alcance</td><td class="num">3.717.245</td></tr>
+        <tr><td>Frecuencia</td><td class="num">6,39</td></tr>
+        <tr><td>CPM</td><td class="num">$1.448</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>TikTok era 13% del plan en 2025. En lo corrido de 2026 es 19%, y en junio y julio llegó a 32% del gasto del mes.</p>
+
+  <p>Su CPM está 35% por debajo del de Meta. Es hoy la exposición más barata del portafolio.</p>
+
+  <p>Reparto del alcance: Bogotá y alrededores 2.600.718 personas (70%), Medellín y alrededores 1.116.527 (30%).</p>
+
+  <h3>Google, el puente hacia el restaurante</h3>
+  <div class="scroll-x">
+    <table>
+      <thead><tr><th>Métrica</th><th class="num">2026</th></tr></thead>
+      <tbody>
+        <tr><td>Inversión</td><td class="num">$13.008.645</td></tr>
+        <tr><td>Impresiones</td><td class="num">9.104.187</td></tr>
+        <tr><td>Visitas a tienda</td><td class="num">20.306</td></tr>
+        <tr><td>Costo por visita</td><td class="num">$641</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>En 2025 no se invirtió un peso en Google. Este año la plataforma llevó 20.306 visitas medidas a los puntos de venta, a $641 cada una.</p>
+
+  <p>Es la única plataforma del plan que mide algo que ocurre en el mundo físico. Las demás miden atención; esta mide personas entrando al restaurante.</p>
+
+  <figure>
+    <div class="chart-box">
+      <svg viewBox="0 0 800 710" role="img" aria-label="Visibilidad publicitaria por punto de venta en impresiones">
+        <rect x="0" y="0" width="800" height="710" fill="#FFFFFF"/>
+        <g font-family="Open Sans, sans-serif" font-size="13" fill="#001E29" text-anchor="end">
+          <text x="190" y="25">Calle 90</text>
+          <text x="190" y="59">Flormorado</text>
+          <text x="190" y="93">Centro Internacional</text>
+          <text x="190" y="127">Zona G</text>
+          <text x="190" y="161">Ciudad del Río</text>
+          <text x="190" y="195">Calle 109</text>
+          <text x="190" y="229">Cedritos Calle 140</text>
+          <text x="190" y="263">Nogal</text>
+          <text x="190" y="297">Laureles</text>
+          <text x="190" y="331">Avenida 19</text>
+          <text x="190" y="365">Parque Colina</text>
+          <text x="190" y="399">Titán Plaza</text>
+          <text x="190" y="433">Calle 122</text>
+          <text x="190" y="467">CC Plaza Claro</text>
+          <text x="190" y="501">CC Hayuelos</text>
+          <text x="190" y="535">Maloka</text>
+          <text x="190" y="569">Chía Cajicá San Roque</text>
+          <text x="190" y="603">C.C. Oviedo</text>
+          <text x="190" y="637">C.C. Santa Fé</text>
+          <text x="190" y="671">Unicentro</text>
+        </g>
+        <g>
+          <rect x="200" y="10" width="480.0" height="20" fill="rgba(0,30,41,.78)"/>
+          <rect x="200" y="44" width="474.2" height="20" fill="rgba(0,30,41,.78)"/>
+          <rect x="200" y="78" width="472.0" height="20" fill="rgba(0,30,41,.78)"/>
+          <rect x="200" y="112" width="392.3" height="20" fill="rgba(0,30,41,.78)"/>
+          <rect x="200" y="146" width="355.2" height="20" fill="#C8FF00"/>
+          <rect x="200" y="180" width="311.1" height="20" fill="rgba(0,30,41,.78)"/>
+          <rect x="200" y="214" width="304.3" height="20" fill="rgba(0,30,41,.78)"/>
+          <rect x="200" y="248" width="264.6" height="20" fill="rgba(0,30,41,.78)"/>
+          <rect x="200" y="282" width="233.3" height="20" fill="#C8FF00"/>
+          <rect x="200" y="316" width="230.3" height="20" fill="rgba(0,30,41,.78)"/>
+          <rect x="200" y="350" width="201.3" height="20" fill="rgba(0,30,41,.78)"/>
+          <rect x="200" y="384" width="195.7" height="20" fill="rgba(0,30,41,.78)"/>
+          <rect x="200" y="418" width="174.8" height="20" fill="rgba(0,30,41,.78)"/>
+          <rect x="200" y="452" width="172.2" height="20" fill="rgba(0,30,41,.78)"/>
+          <rect x="200" y="486" width="165.4" height="20" fill="rgba(0,30,41,.78)"/>
+          <rect x="200" y="520" width="160.6" height="20" fill="rgba(0,30,41,.78)"/>
+          <rect x="200" y="554" width="134.5" height="20" fill="rgba(0,30,41,.78)"/>
+          <rect x="200" y="588" width="63.2" height="20" fill="#C8FF00"/>
+          <rect x="200" y="622" width="22.1" height="20" fill="rgba(0,30,41,.78)"/>
+          <rect x="200" y="656" width="8.9" height="20" fill="rgba(0,30,41,.78)"/>
+        </g>
+        <g font-family="Open Sans, sans-serif" font-size="12.5" fill="#001E29">
+          <text x="688.0" y="25">842.591</text>
+          <text x="682.2" y="59">832.343</text>
+          <text x="680.0" y="93">828.561</text>
+          <text x="600.3" y="127">688.712</text>
+          <text x="563.2" y="161">623.542</text>
+          <text x="519.1" y="195">546.087</text>
+          <text x="512.3" y="229">534.105</text>
+          <text x="472.6" y="263">464.498</text>
+          <text x="441.3" y="297">409.536</text>
+          <text x="438.3" y="331">404.229</text>
+          <text x="409.3" y="365">353.339</text>
+          <text x="403.7" y="399">343.598</text>
+          <text x="382.8" y="433">306.868</text>
+          <text x="380.2" y="467">302.318</text>
+          <text x="373.4" y="501">290.424</text>
+          <text x="368.6" y="535">281.903</text>
+          <text x="342.5" y="569">236.118</text>
+          <text x="271.2" y="603">110.932</text>
+          <text x="230.1" y="637">38.837</text>
+          <text x="216.9" y="671">15.569</text>
+        </g>
+      </svg>
+    </div>
+    <div class="legend">
+      <span><i class="swatch" style="background:#C8FF00;border-color:#303D00"></i>Puntos de Medellín</span>
+      <span><i class="swatch" style="background:rgba(0,30,41,.78)"></i>Puntos de Bogotá y alrededores</span>
+    </div>
+    <figcaption>Impresiones publicitarias de cada punto de venta en su zona geográfica inmediata.</figcaption>
+  </figure>
+
+  <p>Tres puntos superan las 800 mil impresiones en su zona: Calle 90, Flormorado y Centro Internacional. Ciudad del Río y Laureles entraron al top 10 en su primer año de operación publicitaria.</p>
+
+  <h3>LinkedIn, exploración</h3>
+  <div class="scroll-x">
+    <table>
+      <thead><tr><th>Métrica</th><th class="num">abril a agosto 2026</th></tr></thead>
+      <tbody>
+        <tr><td>Inversión</td><td class="num">$4.348.810</td></tr>
+        <tr><td>Impresiones</td><td class="num">211.641</td></tr>
+        <tr><td>CPM</td><td class="num">$20.548</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>LinkedIn se abrió en abril para buscar contactos comerciales del servicio de catering, un público que no vive en Meta ni en TikTok.</p>
+
+  <p>Su CPM de $20.548 es 9,3 veces el de Meta, y esa es la naturaleza de la plataforma: se paga más caro porque se compra un perfil profesional específico, no alcance masivo. Cinco meses de operación y $4.348.810 invertidos son suficientes para decidir si el costo por contacto justifica sostenerla.</p>
+</section>
+
+<!-- ============ PARTE 2 ============ -->
+<section>
+  <p class="kicker">Parte 2</p>
+  <h2>El sitio <span class="accent">web</span></h2>
+  <hr class="rule">
+
+  <div class="scroll-x">
+    <table>
+      <thead><tr><th>Métrica</th><th class="num">2025</th><th class="num">2026</th><th class="num">Variación</th></tr></thead>
+      <tbody>
+        <tr><td>Usuarios</td><td class="num">23.574</td><td class="num">65.533</td><td class="num">+178%</td></tr>
+        <tr><td>Tráfico directo</td><td class="num">16.393</td><td class="num">40.515</td><td class="num">+147%</td></tr>
+        <tr><td>Otras fuentes</td><td class="num">7.181</td><td class="num">25.018</td><td class="num">+248%</td></tr>
+        <tr><td>Usuarios de Bogotá</td><td class="num">20.495</td><td class="num">47.193</td><td class="num">+130%</td></tr>
+        <tr><td>Usuarios de Medellín</td><td class="num">834</td><td class="num">6.906</td><td class="num">&times;8,3</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>40.515 personas escribieron la dirección del sitio para entrar, 24.122 más que el año pasado. Nadie teclea el nombre de una marca que no tiene en la cabeza.</p>
+
+  <p>Medellín pasó de 834 a 6.906 usuarios, y de pesar 3,5% del tráfico a pesar 10,5%. La apuesta del año también aterrizó aquí.</p>
+
+  <figure>
+    <div class="chart-box">
+      <svg viewBox="0 0 800 340" role="img" aria-label="Usuarios del sitio web 2025 contra 2026, separando tráfico directo y otras fuentes">
+        <rect x="0" y="0" width="800" height="340" fill="#FFFFFF"/>
+        <line x1="150" y1="290" x2="650" y2="290" stroke="rgba(0,30,41,.25)"/>
+
+        <rect x="220" y="230"   width="120" height="60"   fill="#C8FF00"/>
+        <rect x="220" y="203.7" width="120" height="26.3" fill="rgba(0,30,41,.55)"/>
+        <text x="280" y="192" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="18" font-weight="700" fill="#001E29">23.574</text>
+        <text x="280" y="312" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="15" fill="rgba(0,30,41,.75)">2025</text>
+
+        <rect x="460" y="141.6" width="120" height="148.4" fill="#C8FF00"/>
+        <rect x="460" y="50"    width="120" height="91.6"  fill="rgba(0,30,41,.55)"/>
+        <text x="520" y="38" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="18" font-weight="700" fill="#001E29">65.533</text>
+        <text x="520" y="312" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="15" fill="rgba(0,30,41,.75)">2026</text>
+
+        <text x="520" y="222" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="15" font-weight="700" fill="#000000">40.515 directos</text>
+        <text x="520" y="102" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">25.018 otras</text>
+      </svg>
+    </div>
+    <div class="legend">
+      <span><i class="swatch" style="background:#C8FF00;border-color:#303D00"></i>Tráfico directo</span>
+      <span><i class="swatch" style="background:rgba(0,30,41,.55)"></i>Otras fuentes</span>
+    </div>
+    <figcaption>Usuarios del sitio en el período 1 de enero a 20 de agosto de cada año.</figcaption>
+  </figure>
+</section>
+
+<!-- ============ PARTE 3 ============ -->
+<section>
+  <p class="kicker">Parte 3</p>
+  <h2>Frentes de trabajo, <span class="accent">septiembre a diciembre</span></h2>
+  <hr class="rule">
+
+  <ol class="frentes">
+    <li>
+      <h4>Reponer y ampliar el banco creativo</h4>
+      <p>Es el frente que condiciona a los demás. La frecuencia de 5,78 dice que se está pidiendo más trabajo a las mismas piezas, y la caída de agosto lo confirma: el mes cierra proyectado en $24.097.184, 14% por debajo de julio, con TikTok corriendo a la mitad del ritmo por falta de material nuevo.</p>
+    </li>
+    <li>
+      <h4>Afinar TikTok</h4>
+      <p>La plataforma ya demostró que es el canal más barato del portafolio. El trabajo del cuatrimestre es de precisión, no de volumen: mejores audiencias, mejores formatos, mejores ganchos en los primeros tres segundos.</p>
+    </li>
+    <li>
+      <h4>Profundizar Google y cerrar el ciclo hacia el punto de venta</h4>
+      <p>Con 20.306 visitas medidas y presencia publicitaria en los 20 puntos, Google deja de ser un experimento. El siguiente paso es usar esa medición como criterio para decidir dónde va el presupuesto, punto por punto.</p>
+    </li>
+    <li>
+      <h4>Convertir el alcance en pedidos</h4>
+      <p>Meta y TikTok pusieron la marca frente a 13.992.666 personas, pero hasta hoy responden por visibilidad. En el cuatrimestre asumen también objetivos comerciales: pedidos en línea y pickup ordenado desde el sitio web. Los 65.533 usuarios del sitio son la materia prima; el trabajo es que una porción mayor termine en una orden.</p>
+    </li>
+    <li>
+      <h4>Consolidar Medellín</h4>
+      <p>La ciudad pasó de apertura a operación: 31,6% de la inversión de Meta, 34,8% de su alcance, dos puntos en el top 10 de visibilidad y 6.906 usuarios en el sitio. El trabajo ahora es por punto de venta, no por ciudad.</p>
+    </li>
+    <li>
+      <h4>Optimizar la mezcla entre plataformas</h4>
+      <p>Incluye la decisión sobre LinkedIn, que a $20.548 de CPM debe justificar cada peso o ceder su lugar.</p>
+    </li>
+  </ol>
+</section>
+
+<!-- ============ PARTE 4 ============ -->
+<section>
+  <p class="kicker">Parte 4</p>
+  <h2>Presupuesto propuesto, <span class="accent">septiembre a diciembre</span></h2>
+  <hr class="rule">
+
+  <div class="note">Punto de partida para discutir, no cifra cerrada.</div>
+
+  <div class="scroll-x">
+    <table>
+      <thead><tr><th>Mes</th><th class="num">Total</th><th class="num">Meta</th><th class="num">TikTok</th><th class="num">Google</th><th class="num">LinkedIn</th></tr></thead>
+      <tbody>
+        <tr><td>Septiembre</td><td class="num">27.500.000</td><td class="num">14.850.000</td><td class="num">7.150.000</td><td class="num">4.950.000</td><td class="num">550.000</td></tr>
+        <tr><td>Octubre</td><td class="num">29.500.000</td><td class="num">15.635.000</td><td class="num">7.965.000</td><td class="num">5.605.000</td><td class="num">295.000</td></tr>
+        <tr><td>Noviembre</td><td class="num">31.500.000</td><td class="num">16.380.000</td><td class="num">8.505.000</td><td class="num">6.300.000</td><td class="num">315.000</td></tr>
+        <tr><td>Diciembre</td><td class="num">28.500.000</td><td class="num">15.390.000</td><td class="num">7.410.000</td><td class="num">5.415.000</td><td class="num">285.000</td></tr>
+        <tr class="total"><td>Total</td><td class="num">117.000.000</td><td class="num">62.255.000</td><td class="num">31.030.000</td><td class="num">22.270.000</td><td class="num">1.445.000</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>Septiembre no es un aumento, es una recuperación. Devuelve la operación al ritmo de junio y julio después del bache de agosto, y depende de que el banco creativo esté repuesto.</p>
+
+  <p>Octubre es el primer mes por encima de todo lo ejecutado en el año. Es la rampa, no el pico: sirve para llegar a noviembre con campañas maduras y aprendidas.</p>
+
+  <p>Noviembre es el pico porque la decisión todavía se puede influir y la atención todavía está barata. En diciembre la subasta se llena de retail y cada peso compra menos exposición.</p>
+
+  <p>Diciembre baja, pero se queda por encima de septiembre. La demanda de diciembre llega sola; el papel de la pauta cambia de generar a recordar, y para eso no hace falta el nivel de noviembre.</p>
+
+  <p>La mezcla continúa la misma curva del año. Meta pasa de 71,1% del gasto en los primeros ocho meses a 53,2% en el cuatrimestre, Google de 7,6% a 19,0% y TikTok de 18,8% a 26,5%. Meta baja en participación pero no en pesos: se mantiene entre $14.850.000 y $16.380.000 mensuales, el mismo nivel de junio y julio.</p>
+
+  <div class="stats">
+    <div class="stat"><span class="n">$308.757.204</span><span class="l">inversión publicitaria proyectada para el cierre de 2026</span></div>
+    <div class="stat"><span class="n">64,3%</span><span class="l">Meta &middot; 21,7% TikTok &middot; 12,0% Google &middot; 2,0% LinkedIn</span></div>
+  </div>
+</section>
+
+<footer>
+  <p><strong>delaossa.co</strong> · marketing digital + IA aplicada<br>
+  Período analizado: 1 de enero a 20 de agosto de 2026, contra el mismo período de 2025. Las cifras de agosto de 2026 son proyección sobre el ritmo de los primeros 20 días.</p>
+</footer>
+
+</div>
+</body>
+</html>
