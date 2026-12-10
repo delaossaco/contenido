@@ -1,0 +1,221 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tráfico e inversión digital · Decorcerámica y competidores</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet"><style>/* Presentación con el idex de delaossa: escala anclada a la altura (base 1080px). */
+:root{--azul:#001E29;--lima:#C8FF00;--fucsia:#EA4099;--gris:#D6D6D6;--gris2:#7A7A7A;
+--t-titulo:clamp(40px,6.4vh,72px);--t-texto:clamp(17px,2.2vh,25px);--t-chico:clamp(13px,1.45vh,17px);
+--serif:'Playfair Display',Georgia,serif;--sans:'Open Sans',system-ui,-apple-system,sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{height:100%;background:#fff;color:#000;font-family:var(--sans)}
+body{overflow:hidden}
+.slide{position:fixed;inset:0;display:none;overflow-y:auto;padding:70px 80px 80px}
+.slide.activa{display:flex}
+.inner{margin:auto;width:100%;max-width:1640px}
+.slide>.inner>h2{font-family:var(--serif);font-weight:400;font-size:var(--t-titulo);line-height:1.08;text-align:center;margin-bottom:.35em}
+.slide>.inner>h2 small{font-family:var(--sans);font-size:var(--t-chico);color:var(--gris2);vertical-align:middle;margin-left:.6em}
+.acento{background:var(--lima);padding:0 .15em}
+.lead{font-size:var(--t-texto);line-height:1.45;max-width:62ch;margin:0 auto 1.2em;text-align:center}
+.sub{font-size:var(--t-chico);color:var(--gris2);text-align:center;margin-bottom:18px}
+.ficticio{font-size:var(--t-chico);color:var(--gris2);text-align:center;margin-top:18px}
+h3{font-family:var(--serif);font-weight:600;font-size:clamp(18px,2.3vh,26px);margin-bottom:.5em}
+
+/* portada */
+.portada{background:var(--azul);color:#fff}
+.portada .inner{text-align:center}
+.portada h1{font-family:var(--serif);font-weight:400;font-size:clamp(56px,11vh,130px);line-height:1}
+.portada .acento{color:#000}
+.kicker{font-size:var(--t-chico);letter-spacing:.12em;text-transform:uppercase;color:var(--lima);margin-bottom:24px}
+.bajada{font-size:var(--t-texto);max-width:40ch;margin:28px auto 0;line-height:1.45}
+.firma{margin-top:48px;font-size:var(--t-texto);letter-spacing:.04em}
+.firma span{color:var(--lima)}
+
+/* listas */
+.claves{list-style:none;max-width:70ch;margin:0 auto 1.2em;display:flex;flex-direction:column;gap:.5em}
+.claves li,.puntos li{font-size:var(--t-texto);line-height:1.4;padding-left:1.1em;position:relative}
+.claves li::before,.puntos li::before{content:"";position:absolute;left:0;top:.55em;width:.45em;height:.45em;background:#000}
+.puntos{list-style:none;display:flex;flex-direction:column;gap:.7em}
+
+/* bloques */
+.dos{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.ancho-diagrama{grid-template-columns:1.25fr 1fr;align-items:center}
+.diagrama{width:100%;height:auto}
+
+/* semanas */
+.semana{border:1px solid var(--gris);border-radius:12px;padding:22px}
+.semana h3{text-align:center}
+.dias{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.dia{border-radius:8px;padding:14px 8px;min-height:110px;font-size:var(--t-chico);font-weight:600;display:flex;flex-direction:column;justify-content:center;text-align:center;gap:6px}
+.dia small{font-weight:400;opacity:.8}
+.semana p{font-size:var(--t-texto);text-align:center;margin-top:16px}
+.semana.mal{background:#FAFAFA}
+
+/* anuncios ficticios */
+.ads{display:flex;gap:18px;justify-content:center;flex-wrap:wrap}
+.ad{width:clamp(170px,16vw,250px);display:flex;flex-direction:column;gap:8px}
+.ad-cuadro{aspect-ratio:4/5;border-radius:10px;padding:16px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
+.ad-formato{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;opacity:.85}
+.ad-gancho{font-family:var(--serif);font-size:clamp(18px,2.3vh,26px);line-height:1.15}
+.ad-escena{font-size:12px;opacity:.85;border-top:1px solid currentColor;padding-top:8px}
+.ad-para{font-size:var(--t-chico);line-height:1.35}
+.ejercicio{display:grid;grid-template-columns:3fr 1fr;gap:28px;align-items:start}
+.grupo{border:1px solid var(--gris);border-radius:12px;padding:18px}
+.grupo h3{text-align:center}
+.grupo.otro{border:2px solid var(--fucsia)}
+.pie-grupo{font-size:var(--t-chico);text-align:center;margin-top:12px}
+.ads.cinco .ad{width:clamp(170px,15vw,250px)}
+
+/* tarjetas de texto */
+.cards{display:grid;gap:18px;margin-bottom:28px}
+.cards.cuatro{grid-template-columns:repeat(4,1fr)}
+.cards.tres{grid-template-columns:repeat(3,1fr)}
+.card{border:1px solid var(--gris);border-radius:12px;overflow:hidden}
+.card h3{background:var(--azul);color:#fff;padding:12px 16px;margin:0}
+.card p{padding:14px 16px;font-size:var(--t-texto);line-height:1.4}
+.cards.cuatro .card p{font-size:clamp(15px,1.8vh,21px)}
+.ver-nueva{align-items:center;border-top:1px solid var(--gris);padding-top:24px}
+.ver-nueva p{font-size:var(--t-texto);line-height:1.45;margin-bottom:.6em}
+
+/* tus anuncios hoy */
+.hoy{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.fila-p{display:grid;grid-template-columns:150px 1fr;gap:12px;border:1px solid var(--gris);border-radius:10px;padding:10px 12px;align-items:center}
+.nom{display:flex;flex-direction:column;gap:2px}
+.nom b{font-family:var(--serif);font-size:clamp(17px,2vh,22px)}
+.nom span{font-size:var(--t-chico);color:var(--gris2)}
+.nom .meta{font-size:12px}
+.ings{display:flex;flex-wrap:wrap;gap:10px}
+.ing{border-left:5px solid var(--c);padding-left:8px}
+.ing span{display:block;font-size:12px;font-weight:600;margin-bottom:4px}
+.minis{display:flex;gap:4px}
+.minis img{width:48px;height:48px;object-fit:cover;border-radius:4px;background:#eee}
+
+/* mapas (mapa_cobertura.py) */
+.fila{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:stretch}
+.fila.dos-mapas{grid-template-columns:repeat(3,minmax(0,1fr))}
+.tarjeta{border:1px solid var(--gris);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.tarjeta h2{font-family:var(--serif);font-weight:400;font-size:clamp(18px,2.2vh,24px);background:var(--azul);color:#fff;padding:10px 16px}
+.cuerpo{padding:12px 14px 16px;display:flex;flex-direction:column;flex:1}
+.tarjeta table{border-collapse:separate;border-spacing:3px;width:100%}
+.tarjeta th{font-weight:400;font-size:12px;color:var(--gris2);text-align:right;padding-right:6px;white-space:nowrap}
+.tarjeta thead th{text-align:center;font-size:14px;color:#000;padding-bottom:4px}
+.tarjeta td{height:64px;border-radius:4px;text-align:center;position:relative;vertical-align:middle;padding:14px 4px 6px}
+.tarjeta td b{display:block;font-size:16px;font-weight:700}
+.tarjeta td span{display:block;font-size:11.5px;line-height:1.3;opacity:.92}
+.tarjeta td.baja{outline:3px solid var(--fucsia);outline-offset:-3px}
+.tarjeta td em{position:absolute;top:3px;left:5px;font-style:normal;font-size:10px;font-weight:700;background:var(--fucsia);color:#fff;padding:0 5px;border-radius:3px}
+.tarjeta td.fuera{background:repeating-linear-gradient(45deg,#EFEFEF 0 6px,#E2E2E2 6px 12px);color:var(--gris2)}
+.lectura{list-style:none;display:flex;flex-direction:column;gap:6px;margin-top:12px}
+.lectura li{font-size:clamp(14px,1.6vh,17px);line-height:1.4;padding-left:14px;position:relative}
+.lectura li::before{content:"";position:absolute;left:0;top:.5em;width:7px;height:7px;background:#000}
+.cuerpo .nota{font-size:12px;color:var(--gris2);margin-top:auto;padding-top:10px;line-height:1.45}
+.patron{background:var(--azul);color:#fff;border-radius:10px;padding:28px;display:flex;flex-direction:column;justify-content:center}
+.patron h3{color:var(--lima)}
+.patron p{font-size:var(--t-texto);line-height:1.45}
+.pie-mapa{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:12.5px;color:var(--gris2);margin-top:18px;border-top:1px solid #E2E2E2;padding-top:12px;line-height:1.5}
+.rampa{display:inline-block;width:110px;height:10px;border-radius:2px;vertical-align:middle;background:linear-gradient(90deg,#E6F7FF,#66D1FF,#0078A3,#001E29)}
+.chip{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:middle}
+.chip.baja{outline:3px solid var(--fucsia);outline-offset:-3px}
+.chip.fuera{background:repeating-linear-gradient(45deg,#EFEFEF 0 3px,#E2E2E2 3px 6px)}
+
+/* lista final */
+.check{max-width:60ch;margin:0 auto;display:flex;flex-direction:column;gap:12px;counter-reset:n;list-style:none}
+.check li{counter-increment:n;font-size:var(--t-texto);line-height:1.4;display:flex;gap:16px;align-items:center}
+.check li::before{content:counter(n);flex:none;width:1.8em;height:1.8em;border-radius:50%;background:var(--azul);color:var(--lima);display:flex;align-items:center;justify-content:center;font-weight:700}
+.pedido{max-width:60ch;margin:28px auto 0;background:var(--lima);padding:18px 22px;border-radius:10px;font-size:var(--t-texto);line-height:1.4}
+
+/* navegación */
+.secs{position:fixed;top:14px;left:50%;transform:translateX(-50%);display:flex;gap:6px;z-index:5;background:rgba(255,255,255,.9);padding:4px;border-radius:20px}
+.secs button{border:1px solid var(--gris);background:#fff;border-radius:16px;padding:4px 14px;font:13px var(--sans);cursor:pointer;color:var(--gris2)}
+.secs button.on{background:var(--azul);color:#fff;border-color:var(--azul)}
+.nav{position:fixed;bottom:14px;right:20px;display:flex;align-items:center;gap:10px;z-index:5;font-size:13px;color:var(--gris2)}
+.nav button{width:38px;height:38px;border-radius:50%;border:1px solid var(--gris);background:#fff;font-size:18px;cursor:pointer}
+body.en-portada .secs{display:none}
+.grupo.bien{border:2px solid var(--azul)}
+.patron p+p{margin-top:.7em}
+.ad-cuadro.con-foto{background-size:cover;background-position:center;color:#fff}
+.ad-cuadro.con-foto::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35) 0%,rgba(0,0,0,0) 30%,rgba(0,0,0,0) 45%,rgba(0,0,0,.78) 100%)}
+.ad-cuadro.con-foto>*{position:relative;z-index:1}
+.cual{font-size:var(--t-chico);color:var(--gris2);text-align:center;margin:-4px 0 14px}
+.dato{font-size:var(--t-texto);text-align:center;max-width:62ch;margin:22px auto 0;background:#F4F4F4;padding:14px 20px;border-radius:10px}
+.grupo .ad{width:clamp(160px,12.6vw,240px)}
+.con-foto .ad-gancho{font-size:clamp(15px,1.95vh,22px);text-shadow:0 1px 3px rgba(0,0,0,.5)}
+/* tus anuncios hoy */
+.cuenta{font-size:var(--t-chico);margin-bottom:10px}
+.tarjeta .ing{margin-bottom:12px}
+.tarjeta .ing span{font-size:13px}
+.tarjeta .minis{flex-wrap:wrap;gap:6px}
+.tarjeta .minis img{width:104px;height:104px;object-fit:cover;border-radius:6px}
+/* Mágica: cinco ideas */
+.ideas{display:grid;grid-template-columns:repeat(5,1fr);gap:18px}
+.idea .foto{aspect-ratio:4/5;border-radius:10px;background-size:cover;background-position:center;position:relative;display:flex;flex-direction:column;justify-content:space-between;padding:12px;color:#fff;overflow:hidden}
+.idea .foto::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35) 0%,rgba(0,0,0,0) 30%,rgba(0,0,0,0) 50%,rgba(0,0,0,.75) 100%)}
+.idea .foto>*{position:relative;z-index:1}
+.idea .gancho{font-family:var(--serif);font-size:clamp(18px,2.2vh,25px);line-height:1.15}
+.idea-ing{font-weight:700;font-size:var(--t-chico);margin-top:10px}
+.idea-para{font-size:var(--t-chico);background:var(--fucsia);color:#fff;display:inline-block;padding:2px 8px;border-radius:4px;margin-top:6px}
+.idea-real{font-size:13px;color:var(--gris2);margin-top:6px;line-height:1.35}
+/* calendario */
+.calendario{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;max-width:1200px;margin:0 auto 28px}
+.mes{border:1px solid var(--gris);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:8px}
+.mes h3{text-align:center}
+.chip-ing{border-radius:8px;padding:12px 14px;font-weight:600;font-size:var(--t-chico);position:relative}
+.chip-ing.sale{opacity:.35;text-decoration:line-through}
+.chip-ing em{position:absolute;right:8px;top:50%;transform:translateY(-50%);font-style:normal;font-size:11px;font-weight:700;padding:1px 6px;border-radius:3px;text-decoration:none}
+.chip-ing em.nuevo{background:#000;color:var(--lima)}
+.chip-ing em.sale{background:#fff;color:#000}
+/* seis preguntas */
+.pasos{border-collapse:separate;border-spacing:0 6px;width:100%;max-width:1400px;margin:0 auto}
+.pasos th{font-size:var(--t-chico);color:#fff;background:var(--azul);text-align:left;padding:10px 14px;font-weight:600}
+.pasos td{font-size:clamp(15px,1.9vh,21px);padding:12px 14px;background:#F6F6F6;line-height:1.35;vertical-align:middle}
+.pasos td.n{width:3em;text-align:center;font-weight:700;background:var(--azul);color:var(--lima)}
+.pasos td.p{font-weight:700;width:26%}
+.pasos td.ej{background:#FFF0F7}
+.claves.dos-col{display:grid;grid-template-columns:1fr 1fr;gap:10px 40px;max-width:1300px}
+.larga .lead{margin-bottom:.6em}
+.slide.larga{padding-top:56px;padding-bottom:60px}
+.larga .inner>h2{margin-bottom:.2em}
+.tarjeta td{padding:12px 4px 4px}
+.tarjeta td span{line-height:1.2}
+
+/* móvil: documento de scroll */
+@media (max-width:820px){
+ body{overflow:auto}
+ .slide{position:relative;display:flex;inset:auto;padding:48px 16px;border-bottom:8px solid #F2F2F2;min-height:auto}
+ .secs,.nav{display:none}
+ :root{--t-titulo:clamp(28px,8vw,40px);--t-texto:16px;--t-chico:13px}
+ .dos,.ancho-diagrama,.ejercicio,.cards.cuatro,.cards.tres,.fila,.fila.dos-mapas{grid-template-columns:1fr}
+ .dias{grid-template-columns:repeat(5,minmax(0,1fr))}
+ .dia{min-height:80px;font-size:11px;padding:8px 4px;hyphens:auto;-webkit-hyphens:auto;overflow-wrap:anywhere}
+ .fila-p,.hoy,.claves.dos-col,.ideas,.calendario{grid-template-columns:1fr}
+ .pasos thead{display:none} .pasos td{display:block;width:auto!important}
+ .ad{width:calc(50% - 10px)}
+ .portada h1{font-size:clamp(40px,14vw,72px)}
+}
+
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin:10px 0 34px}
+.stat{background:var(--azul);color:#fff;border-radius:12px;padding:26px 20px;text-align:center}
+.stat b{display:block;white-space:nowrap;font-family:var(--serif);font-weight:400;font-size:clamp(34px,6vh,72px);color:var(--lima);line-height:1.05}
+.stat span{display:block;font-size:var(--t-chico);margin-top:10px;line-height:1.35}
+.pasos.cifras td:not(.p){text-align:right;font-variant-numeric:tabular-nums}
+.pasos.cifras th:not(:first-child){text-align:right}
+.pasos tr.total td{background:var(--lima);font-weight:700}
+.sub{max-width:120ch;margin:18px auto 0;line-height:1.45}
+@media (max-width:820px){.stats{grid-template-columns:1fr 1fr}.stat b{font-size:clamp(24px,7vw,34px)}.pasos.cifras td{display:table-cell!important}.pasos.cifras thead{display:table-header-group}}
+</style></head><body><nav class="secs"><button data-sec="0">Cómo medimos</button><button data-sec="1">Orgánico</button><button data-sec="2">Inversión</button><button data-sec="3">Para 2027</button></nav><section class="slide portada" data-sec="0"><div class="inner"><p class="kicker">Decorcerámica · Corona · Alfa · Cerámica Italia · Pisende</p><h1>Tráfico desde Google e <span class="acento">inversión</span> digital</h1><p class="bajada">2025 frente a 2026, con datos hasta noviembre. Estimaciones de dos herramientas, corregidas con los datos reales de Decorcerámica.</p><p class="firma">delaossa<span>.co</span></p></div></section>
+<section class="slide " data-sec="0"><div class="inner"><h2>Sabemos lo de Decorcerámica, <span class="acento">estimamos</span> lo de los demás</h2><div class="cards tres"><div class="card"><h3>Lo que sabemos</h3><p>Decorcerámica recibió −41 % de visitas desde Google sin pagar entre enero y noviembre, y su pauta subió +2 %: no se redujo.</p></div><div class="card"><h3>Lo que estimamos</h3><p>Cuánto tráfico orgánico tiene cada competidor y hacia dónde va, en un rango entre dos herramientas calibradas con Decorcerámica.</p></div><div class="card"><h3>Lo que no se ve</h3><p>Cuánto invierte cada competidor en pauta. Las herramientas ven el 3 % de los clics pagados de Decorcerámica: no alcanza para medir a nadie.</p></div></div></div></section>
+<section class="slide " data-sec="0"><div class="inner"><h2>La caída real de Decorcerámica quedó <span class="acento">entre</span> las dos herramientas</h2><svg class="diagrama" viewBox="0 0 1500 520" role="img"><style>.e{font:17px "Open Sans",sans-serif;fill:#7A7A7A}.v{font:600 19px "Open Sans",sans-serif}</style><line x1="90" x2="1270" y1="460.0" y2="460.0" stroke="#EDEDED"/><text class="e" x="78" y="465.0" text-anchor="end">0</text><line x1="90" x2="1270" y1="353.5" y2="353.5" stroke="#EDEDED"/><text class="e" x="78" y="358.5" text-anchor="end">13.466</text><line x1="90" x2="1270" y1="247.0" y2="247.0" stroke="#EDEDED"/><text class="e" x="78" y="252.0" text-anchor="end">26.933</text><line x1="90" x2="1270" y1="140.5" y2="140.5" stroke="#EDEDED"/><text class="e" x="78" y="145.5" text-anchor="end">40.399</text><line x1="90" x2="1270" y1="34.0" y2="34.0" stroke="#EDEDED"/><text class="e" x="78" y="39.0" text-anchor="end">53.866</text><text class="e" x="90.0" y="486" text-anchor="middle">ene 25</text><text class="e" x="250.9" y="486" text-anchor="middle">abr 25</text><text class="e" x="411.8" y="486" text-anchor="middle">jul 25</text><text class="e" x="572.7" y="486" text-anchor="middle">oct 25</text><text class="e" x="733.6" y="486" text-anchor="middle">ene 26</text><text class="e" x="894.5" y="486" text-anchor="middle">abr 26</text><text class="e" x="1055.5" y="486" text-anchor="middle">jul 26</text><text class="e" x="1216.4" y="486" text-anchor="middle">oct 26</text><line x1="572.7" x2="572.7" y1="34" y2="460" stroke="#7A7A7A" stroke-dasharray="4 4"/><text class="e" x="580.7" y="50">Migración a VTEX IO</text><path d="M90.0,99.8 L143.6,107.7 L197.3,72.7 L250.9,135.8 L304.5,113.6 L358.2,146.1 L411.8,99.3 L465.5,147.5 L519.1,137.0 L572.7,131.6 L626.4,203.6 L680.0,255.1 L733.6,190.4 L787.3,245.8 L840.9,259.2 L894.5,289.4 L948.2,292.1 L1001.8,312.2 L1055.5,264.7 L1109.1,282.7 L1162.7,238.0 L1216.4,249.4 L1270.0,259.1" fill="none" stroke="#000" stroke-width="4" stroke-dasharray="" stroke-linejoin="round"/><path d="M465.5,180.2 L519.1,174.1 L572.7,171.8 L626.4,221.7 L680.0,266.4 L733.6,189.0 L787.3,245.1 L840.9,260.3 L894.5,291.2 L948.2,293.2 L1001.8,307.1 L1055.5,257.8 L1109.1,269.8 L1162.7,244.3 L1216.4,264.3 L1270.0,282.1" fill="none" stroke="#7A7A7A" stroke-width="3" stroke-dasharray="6 5" stroke-linejoin="round"/><path d="M90.0,202.4 L143.6,227.4 L197.3,232.5 L250.9,270.5 L304.5,286.9 L358.2,304.5 L411.8,125.9 L465.5,304.4 L519.1,286.6 L572.7,284.5 L626.4,283.1 L680.0,303.4 L733.6,316.2 L787.3,321.2 L840.9,330.3 L894.5,318.2 L948.2,310.7 L1001.8,315.4 L1055.5,336.6 L1109.1,345.3 L1162.7,290.5 L1216.4,302.1 L1270.0,326.4" fill="none" stroke="#EA4099" stroke-width="3" stroke-dasharray="" stroke-linejoin="round"/><text class="v" x="1282" y="265.1" fill="#000">Real, Analytics</text><text class="v" x="1282" y="288.1" fill="#7A7A7A">Real, Search Console</text><text class="v" x="1282" y="332.4" fill="#EA4099">DataForSEO</text><text class="e" x="90" y="24">Visitas al mes desde Google sin pagar</text></svg><p class="sub">Enero–noviembre 2026 frente a 2025: real −41 % · DataForSEO −31 % · Semrush −47 %. DataForSEO subestima el volumen (×1,41) y Semrush lo sobreestima (×0,66).</p></div></section>
+<section class="slide " data-sec="1"><div class="inner"><h2>Corona y Decorcerámica <span class="acento">caen</span>, Pisende crece y Alfa no tiene un resultado firme</h2><svg class="diagrama" viewBox="0 0 1500 470" role="img"><style>.e{font:15px "Open Sans",sans-serif;fill:#7A7A7A}.m{font:600 22px "Playfair Display",serif}.v{font:600 16px "Open Sans",sans-serif}</style><line x1="250.0" x2="250.0" y1="20" y2="420" stroke="#EDEDED"/><text class="e" x="250.0" y="448" text-anchor="middle">−60 %</text><line x1="433.1" x2="433.1" y1="20" y2="420" stroke="#EDEDED"/><text class="e" x="433.1" y="448" text-anchor="middle">−40 %</text><line x1="616.2" x2="616.2" y1="20" y2="420" stroke="#EDEDED"/><text class="e" x="616.2" y="448" text-anchor="middle">−20 %</text><line x1="799.2" x2="799.2" y1="20" y2="420" stroke="#000"/><text class="e" x="799.2" y="448" text-anchor="middle">0 %</text><line x1="982.3" x2="982.3" y1="20" y2="420" stroke="#EDEDED"/><text class="e" x="982.3" y="448" text-anchor="middle">+20 %</text><line x1="1165.4" x2="1165.4" y1="20" y2="420" stroke="#EDEDED"/><text class="e" x="1165.4" y="448" text-anchor="middle">+40 %</text><line x1="1348.5" x2="1348.5" y1="20" y2="420" stroke="#EDEDED"/><text class="e" x="1348.5" y="448" text-anchor="middle">+60 %</text><text class="m" x="226" y="68" text-anchor="end">Decorcerámica</text><line x1="368.7" x2="513.0" y1="60" y2="60" stroke="#EA4099" stroke-width="12" stroke-linecap="round" opacity=".35"/><circle cx="513.0" cy="60" r="9" fill="#EA4099" stroke="#EA4099" stroke-width="3"/><text class="e" x="513.0" y="92" text-anchor="middle">DataForSEO −31 %</text><circle cx="368.7" cy="60" r="9" fill="#fff" stroke="#EA4099" stroke-width="3"/><text class="e" x="368.7" y="42" text-anchor="middle">Semrush −47 %</text><rect x="418.5" y="51" width="18" height="18" fill="#000" transform="rotate(45 427.5 60)"/><text class="v" x="427.5" y="116" text-anchor="middle">Real −41 %</text><text class="m" x="226" y="150" text-anchor="end">Corona</text><line x1="407.9" x2="719.5" y1="142" y2="142" stroke="#001E29" stroke-width="12" stroke-linecap="round" opacity=".35"/><circle cx="719.5" cy="142" r="9" fill="#001E29" stroke="#001E29" stroke-width="3"/><text class="e" x="719.5" y="174" text-anchor="middle">DataForSEO −9 %</text><circle cx="407.9" cy="142" r="9" fill="#fff" stroke="#001E29" stroke-width="3"/><text class="e" x="407.9" y="124" text-anchor="middle">Semrush −43 %</text><text class="m" x="226" y="232" text-anchor="end">Alfa</text><line x1="619.7" x2="1106.5" y1="224" y2="224" stroke="#0078A3" stroke-width="12" stroke-linecap="round" opacity=".35"/><circle cx="1106.5" cy="224" r="9" fill="#0078A3" stroke="#0078A3" stroke-width="3"/><text class="e" x="1106.5" y="256" text-anchor="middle">DataForSEO +34 %</text><circle cx="619.7" cy="224" r="9" fill="#fff" stroke="#0078A3" stroke-width="3"/><text class="e" x="619.7" y="206" text-anchor="middle">Semrush −20 %</text><text class="m" x="226" y="314" text-anchor="end">Cerámica Italia</text><circle cx="649.8" cy="306" r="9" fill="#A36D00" stroke="#A36D00" stroke-width="3"/><text class="e" x="649.8" y="338" text-anchor="middle">DataForSEO −16 %</text><text class="m" x="226" y="396" text-anchor="end">Pisende</text><line x1="849.6" x2="1240.1" y1="388" y2="388" stroke="#80A300" stroke-width="12" stroke-linecap="round" opacity=".35"/><circle cx="1240.1" cy="388" r="9" fill="#80A300" stroke="#80A300" stroke-width="3"/><text class="e" x="1240.1" y="420" text-anchor="middle">DataForSEO +48 %</text><circle cx="849.6" cy="388" r="9" fill="#fff" stroke="#80A300" stroke-width="3"/><text class="e" x="849.6" y="370" text-anchor="middle">Semrush +6 %</text></svg><p class="sub">Variación de visitas orgánicas, enero–noviembre 2026 frente a 2025. Punto lleno: DataForSEO; punto vacío: Semrush; rombo: dato real. Pisende sin los meses de 2025 en que cada herramienta perdió el sitio. Cerámica Italia no está en el informe de Semrush.</p></div></section>
+<section class="slide " data-sec="1"><div class="inner"><h2>Corona recibe más de cinco veces el orgánico de Decorcerámica, y <span class="acento">Pisende</span> ya la alcanzó</h2><svg class="diagrama" viewBox="0 0 1500 460" role="img"><style>.e{font:15px "Open Sans",sans-serif;fill:#7A7A7A}.m{font:600 22px "Playfair Display",serif}.v{font:600 19px "Open Sans",sans-serif}</style><text class="m" x="226" y="48" text-anchor="end">Corona</text><rect x="250" y="24" width="909.8" height="32" fill="#001E29"/><rect x="1159.8" y="24" width="15.1" height="32" fill="#001E29" opacity=".35"/><text class="v" x="1186.9" y="47">1.516 a 1.541 mil</text><text class="m" x="226" y="126" text-anchor="end">Alfa</text><rect x="250" y="102" width="449.6" height="32" fill="#0078A3"/><rect x="699.6" y="102" width="80.7" height="32" fill="#0078A3" opacity=".35"/><text class="v" x="792.3" y="125">749 a 884 mil</text><text class="m" x="226" y="204" text-anchor="end">Cerámica Italia</text><rect x="250" y="180" width="272.9" height="32" fill="#A36D00"/><text class="v" x="534.9" y="203">455 mil (una sola herramienta)</text><text class="m" x="226" y="282" text-anchor="end">Pisende</text><rect x="250" y="258" width="146.7" height="32" fill="#80A300"/><rect x="396.7" y="258" width="37.0" height="32" fill="#80A300" opacity=".35"/><text class="v" x="445.7" y="281">244 a 306 mil</text><text class="m" x="226" y="360" text-anchor="end">Decorcerámica</text><rect x="250" y="336" width="165.2" height="32" fill="#EA4099"/><text class="v" x="427.2" y="359">275 mil reales</text></svg><p class="sub">Visitas desde Google sin pagar, enero–noviembre 2026. Cada herramienta corregida con la diferencia que mostró en Decorcerámica; el rango va de una a otra. Supone que las dos fallan con los competidores en la misma proporción que con Decorcerámica.</p></div></section>
+<section class="slide " data-sec="1"><div class="inner"><h2>Desde mitad de 2026, Corona y Cerámica Italia <span class="acento">pierden</span> orgánico mes a mes</h2><svg class="diagrama" viewBox="0 0 1500 520" role="img"><style>.e{font:17px "Open Sans",sans-serif;fill:#7A7A7A}.v{font:600 19px "Open Sans",sans-serif}</style><line x1="90" x2="1270" y1="460.0" y2="460.0" stroke="#EDEDED"/><text class="e" x="78" y="465.0" text-anchor="end">0</text><line x1="90" x2="1270" y1="353.5" y2="353.5" stroke="#EDEDED"/><text class="e" x="78" y="358.5" text-anchor="end">65</text><line x1="90" x2="1270" y1="247.0" y2="247.0" stroke="#EDEDED"/><text class="e" x="78" y="252.0" text-anchor="end">130</text><line x1="90" x2="1270" y1="140.5" y2="140.5" stroke="#EDEDED"/><text class="e" x="78" y="145.5" text-anchor="end">195</text><line x1="90" x2="1270" y1="34.0" y2="34.0" stroke="#EDEDED"/><text class="e" x="78" y="39.0" text-anchor="end">260</text><text class="e" x="90.0" y="486" text-anchor="middle">ene 25</text><text class="e" x="250.9" y="486" text-anchor="middle">abr 25</text><text class="e" x="411.8" y="486" text-anchor="middle">jul 25</text><text class="e" x="572.7" y="486" text-anchor="middle">oct 25</text><text class="e" x="733.6" y="486" text-anchor="middle">ene 26</text><text class="e" x="894.5" y="486" text-anchor="middle">abr 26</text><text class="e" x="1055.5" y="486" text-anchor="middle">jul 26</text><text class="e" x="1216.4" y="486" text-anchor="middle">oct 26</text><path d="M90.0,249.6 L143.6,270.1 L197.3,274.3 L250.9,305.3 L304.5,318.6 L358.2,333.0 L411.8,187.2 L465.5,332.9 L519.1,318.4 L572.7,316.7 L626.4,315.6 L680.0,332.1 L733.6,342.6 L787.3,346.7 L840.9,354.1 L894.5,344.2 L948.2,338.1 L1001.8,341.9 L1055.5,359.2 L1109.1,366.3 L1162.7,321.6 L1216.4,331.0 L1270.0,350.9" fill="none" stroke="#EA4099" stroke-width="4" stroke-dasharray="" stroke-linejoin="round"/><path d="M90.0,283.3 L143.6,287.5 L197.3,297.6 L250.9,310.9 L304.5,307.5 L358.2,294.4 L411.8,296.8 L465.5,294.8 L519.1,288.2 L572.7,301.5 L626.4,300.5 L680.0,290.7 L733.6,285.3 L787.3,293.9 L840.9,303.2 L894.5,291.5 L948.2,298.6 L1001.8,291.5 L1055.5,316.3 L1109.1,332.1 L1162.7,326.3 L1216.4,335.8 L1270.0,345.1" fill="none" stroke="#001E29" stroke-width="3" stroke-dasharray="" stroke-linejoin="round"/><path d="M90.0,319.6 L143.6,294.3 L197.3,301.5 L250.9,316.3 L304.5,313.5 L358.2,327.5 L411.8,325.2 L465.5,308.8 L519.1,274.8 L572.7,255.0 L626.4,258.1 L680.0,259.2 L733.6,262.0 L787.3,266.2 L840.9,253.8 L894.5,202.8 L948.2,216.8 L1001.8,222.9 L1055.5,255.7 L1109.1,242.1 L1162.7,224.1 L1216.4,271.8 L1270.0,283.8" fill="none" stroke="#0078A3" stroke-width="3" stroke-dasharray="8 5" stroke-linejoin="round"/><path d="M90.0,299.1 L143.6,294.5 L197.3,295.8 L250.9,291.6 L304.5,292.6 L358.2,321.0 L411.8,322.5 L465.5,308.7 L519.1,314.6 L572.7,272.9 L626.4,271.1 L680.0,269.2 L733.6,278.5 L787.3,339.6 L840.9,333.9 L894.5,294.4 L948.2,292.4 L1001.8,296.2 L1055.5,327.0 L1109.1,336.3 L1162.7,339.7 L1216.4,358.8 L1270.0,377.7" fill="none" stroke="#A36D00" stroke-width="3" stroke-dasharray="3 4" stroke-linejoin="round"/><path d="M90.0,218.6 L143.6,243.2 L197.3,289.1 L250.9,401.2 L304.5,394.5 L358.2,329.4 L411.8,303.9 L465.5,268.0 L519.1,237.3 L572.7,232.3 L626.4,284.7 L680.0,351.7 L733.6,346.6 L787.3,314.7 L840.9,292.2 L894.5,237.7 L948.2,195.6 L1001.8,107.7 L1055.5,112.0 L1109.1,60.4 L1162.7,51.8 L1216.4,138.6 L1270.0,147.6" fill="none" stroke="#80A300" stroke-width="3" stroke-dasharray="12 4 3 4" stroke-linejoin="round"/><text class="v" x="1282" y="153.6" fill="#80A300">Pisende</text><text class="v" x="1282" y="289.8" fill="#0078A3">Alfa</text><text class="v" x="1282" y="351.1" fill="#001E29">Corona</text><text class="v" x="1282" y="373.1" fill="#EA4099">Decorcerámica</text><text class="v" x="1282" y="395.1" fill="#A36D00">Cerámica Italia</text><text class="e" x="90" y="24">Índice: promedio mensual de 2025 = 100</text></svg><p class="sub">Estimación de DataForSEO por mes. Pisende arranca de un hueco en abril y mayo de 2025; el salto de julio de 2025 en Decorcerámica es un dato atípico de la herramienta.</p></div></section>
+<section class="slide " data-sec="2"><div class="inner"><h2>Decorcerámica no redujo su pauta: invirtió lo mismo y la <span class="acento">movió</span> de canal</h2><table class="pasos cifras"><thead><tr><th>Plataforma</th><th>Ene–nov 2025<br>(millones de pesos)</th><th>Ene–nov 2026<br>(millones de pesos)</th><th>Variación</th></tr></thead><tbody><tr><td class="p">Google Search</td><td>299,1</td><td>310,3</td><td>+4 %</td></tr><tr><td class="p">Google Performance Max</td><td>78,7</td><td>114,3</td><td>+45 %</td></tr><tr><td class="p">Google Display, video y Demand Gen</td><td>97,7</td><td>33,1</td><td>−66 %</td></tr><tr><td class="p">Meta</td><td>275,1</td><td>253,4</td><td>−8 %</td></tr><tr><td class="p">TikTok (desde septiembre de 2025)</td><td>4,2</td><td>56,8</td><td>canal nuevo</td></tr><tr class=total><td class="p">Total</td><td>754,7</td><td>767,9</td><td>+2 %</td></tr></tbody></table><p class="sub">Gasto real de las cuentas de Decorcerámica. Display bajó y el dinero pasó a Performance Max y TikTok.</p></div></section>
+<section class="slide " data-sec="2"><div class="inner"><h2>Las herramientas ven el <span class="acento">3 %</span> de la pauta de Decorcerámica en Google</h2><div class="stats"><div class="stat"><b>444.383</b><span>clics reales en anuncios de búsqueda, ene–nov 2026</span></div><div class="stat"><b>13.917</b><span>visitas pagadas que estimó Semrush (3,1 %)</span></div><div class="stat"><b>310 M</b><span>pesos reales en Google Search</span></div><div class="stat"><b>3,9 M</b><span>pesos que estimó Semrush (US$ 1.128)</span></div></div><p class="lead">Con esa cobertura no se puede medir la inversión de nadie, ni siquiera su dirección: Semrush dijo que la pauta de Decorcerámica bajó y en realidad subió. DataForSEO ve todavía menos.</p></div></section>
+<section class="slide " data-sec="2"><div class="inner"><h2>Lo que sí se ve: Corona y Alfa aparecen más en búsqueda; Cerámica Italia domina <span class="acento">Meta</span></h2><table class="pasos cifras"><thead><tr><th>Marca</th><th>Visitas pagadas en Google<br>según Semrush, ene–nov 2026</th><th>Pauta en Google Search, ene–nov 2026<br>(millones de pesos, especulación)</th><th>Anuncios activos en Meta<br>el 9 de diciembre de 2026</th></tr></thead><tbody><tr><td class="p">Decorcerámica</td><td>13.917</td><td>310 reales</td><td>72</td></tr><tr><td class="p">Corona</td><td>81.673</td><td>1.430 a 1.820</td><td>48</td></tr><tr><td class="p">Alfa</td><td>38.210</td><td>670 a 850</td><td>67</td></tr><tr><td class="p">Cerámica Italia</td><td>sin dato</td><td>casi nada en búsqueda</td><td>598</td></tr><tr><td class="p">Pisende</td><td>0</td><td>casi nada en búsqueda</td><td>21</td></tr></tbody></table><p class="sub">La columna de pauta divide lo que ve Semrush por la cobertura que tuvo en Decorcerámica (3,1 a 4,0 %) y lo multiplica por su costo por clic real (698 pesos). Es un orden de magnitud, no una cifra: supone que Semrush ve igual a todas las marcas. Los anuncios de Meta son una foto de un día y cuentan solo la página principal de cada marca.</p></div></section>
+<section class="slide " data-sec="3"><div class="inner"><h2>El documento de Semrush acierta en el orgánico y se <span class="acento">equivoca</span> en la pauta</h2><div class="cards tres"><div class="card"><h3>Se sostiene</h3><p>Decorcerámica y Corona caen en orgánico; Pisende crece. Ninguna herramienta da el presupuesto real. Calibrar con los datos propios: es lo que hicimos aquí.</p></div><div class="card"><h3>No se sostiene</h3><p>«Decorcerámica redujo la pauta»: subió +2 %. «Corona y Alfa aumentaron»: Semrush ve muy poco para afirmarlo. Alfa cae −20 % en Semrush y sube +34 % en DataForSEO.</p></div><div class="card"><h3>Faltaba</h3><p>Cerámica Italia, con 65 % más orgánico que Decorcerámica y la mayor actividad en Meta. Y el hueco de Pisende al inicio de 2025, que infla su crecimiento.</p></div></div></div></section>
+<section class="slide " data-sec="3"><div class="inner"><h2>Para saber cuánto pauta la competencia hay una fuente <span class="acento">gratis</span> que no hemos abierto</h2><table class="pasos"><thead><tr><th>Fuente</th><th>Qué da</th><th>Costo</th><th>Límite</th></tr></thead><tbody><tr><td class="p">Informe de subastas de Google Ads</td><td>En qué porcentaje de las búsquedas de Decorcerámica aparece cada competidor y cuántas veces queda arriba</td><td>Gratis, en la cuenta de Decorcerámica</td><td>Solo las palabras en que pauta Decorcerámica</td></tr><tr><td class="p">Registro semanal de la Biblioteca de Meta</td><td>Anuncios activos, fechas y mensajes de cada marca, semana a semana</td><td>Gratis, una hora a la semana</td><td>Da actividad, no gasto</td></tr><tr><td class="p">Similarweb Ad Intelligence</td><td>Gasto estimado en búsqueda y Display, tráfico total por canal</td><td>US$ 540 a 649 al mes (según terceros)</td><td>Probar antes si tiene datos de Colombia</td></tr><tr><td class="p">Sensor Tower o AdClarity</td><td>Gasto estimado en Meta, Display y YouTube</td><td>Por cotización</td><td>Cobertura de Colombia por confirmar</td></tr></tbody></table></div></section>
+<section class="slide " data-sec="3"><div class="inner"><h2>Cinco puntos de <span class="acento">partida</span> para el plan 2027</h2><ol class="check"><li>Orgánico de Decorcerámica: 26.700 visitas al mes (septiembre a noviembre de 2026), frente a 38.300 un año antes.</li><li>Pauta de Decorcerámica: 768 millones de pesos de enero a noviembre de 2026 en Google, Meta y TikTok.</li><li>Corona y Cerámica Italia pierden orgánico desde mitad de año: dejan espacio en las búsquedas.</li><li>Pisende crece en Google sin pagar anuncios de búsqueda: compite con contenido y con Meta.</li><li>La inversión de los competidores se cierra con el informe de subastas y el registro de Meta desde enero.</li></ol></div></section><div class="nav"><button id="prev" aria-label="Anterior">←</button><span id="pos"></span><button id="next" aria-label="Siguiente">→</button></div><script>
+const slides=[...document.querySelectorAll('.slide')];let i=0;
+const pos=document.getElementById('pos'),secs=[...document.querySelectorAll('.secs button')];
+function render(){slides.forEach((s,k)=>s.classList.toggle('activa',k===i));pos.textContent=(i+1)+' / '+slides.length;
+ const sec=slides[i].dataset.sec;secs.forEach(b=>b.classList.toggle('on',b.dataset.sec===sec));slides[i].scrollTop=0;
+ document.body.classList.toggle('en-portada',slides[i].classList.contains('portada'));}
+function go(n){i=Math.max(0,Math.min(slides.length-1,n));render();}
+document.getElementById('prev').onclick=()=>go(i-1);document.getElementById('next').onclick=()=>go(i+1);
+secs.forEach(b=>b.onclick=()=>go(slides.findIndex(s=>s.dataset.sec===b.dataset.sec)));
+document.addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(i+1);if(e.key==='ArrowLeft')go(i-1);});
+render();</script></body></html>
